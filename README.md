@@ -1,18 +1,3 @@
-After I added the Rectangles and LooseTriangles class, I noticed there was a lot of the same code
-that could be abstracted so I moved a lot of my code in the PokerTriangles class in homework 2 to
-an abstract class called PokerPolygonsBase class. I then had PokerTriangles inherit from
-PokerPolygonsBase and override any methods that were different like getScore(). I did the same for
-PokerRectangles, inheriting from PokerPolygonsBase and overriding methods that were different and
-also adding a field for the width of the board. For LoosePokerTriangles, since this class is a
-PokerTriangles, I inherited from the PokerTriangles class and overrode the methods that differed. 
+In this project, I applied key concepts including inheritance, design patterns, and interface segregation to build a well-known card game. I really enjoyed applying the Builder pattern to this project, as it taught me the value of flexible object construction. Additionally, it was super cool applying a concept I was quite already familiar with, inheritance for abstracting common functionality, to a real application. Furthermore, creating comprehensive tests with mock objects really deepened my understanding of unit testing principles and testing edge cases. 
 
-For the view, I did the same thing, creating an abstract class with the method render() because
-PokerRectanglesTextualView and PokerTrianglesTextualView had the same method for those. And then in
-each respective class, I had each inherit from PokerPolygonsBaseTextualView and override the
-toString() method. 
-
-Regarding design of my model in homework 2, I changed the suits field in my PokerCard class to an 
-enumeration because I was originally throwing an IllegalArgumentException at 
-runtime instead. I was also going to change the rank field to an enumeration but when I did that, it
-broke a lot of my code and tests so I decided to just keep that and make a note for future 
-assignments to use enumerations. 
+As my first MVC project, I also gained valuable experience in separating concerns across Model, View, and Controller components. Learning to manage the flow of data and user interactions through interfaces helped me understand how to build scalable, maintainable applications—something I will take with me in future projects. 
